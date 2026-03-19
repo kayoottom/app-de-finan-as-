@@ -1,4 +1,4 @@
-# Fluxo — App de Finanças Pessoais
+#  App de Finanças Pessoais
 
 Projeto React + JavaScript com CSS Modules para controle financeiro pessoal.
 
